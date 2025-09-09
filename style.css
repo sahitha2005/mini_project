@@ -1,0 +1,115 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body, html, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* App container with background */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Form overlay */
+.form-overlay {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.form-overlay h1 {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Signup/ Login forms */
+.signup-form, form {
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #444;
+}
+
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* Buttons */
+.form-overlay button[type="submit"] {
+  width: 50%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-overlay button[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+/* Link button to toggle login/signup */
+.link-button {
+  background: none;
+  border: none;
+  color: #007BFF;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+}
+
+/* Signup title "Tamil" above form */
+.signup-form h2 {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Optional message styling */
+#msg {
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+}
